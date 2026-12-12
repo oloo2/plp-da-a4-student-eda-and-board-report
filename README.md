@@ -2,8 +2,8 @@
 
 This repository contains two end-to-end data analytics engagements built with Python (`pandas`, `numpy`, `matplotlib`) and Google Looker Studio:
 
-1. **Engagement 1 — County Education Office (`student_eda.ipynb`):** A structured five-step Exploratory Data Analysis (Structure, Univariate, Bivariate, Multivariate, and Hypotheses) across 1,200 secondary school students in six Kenyan counties, including subgroup segmentation, OLS trend-line modeling (`np.polyfit`), and targeted policy recommendations.
-2. **Engagement 2 — Duka Electronics Board (`board_report.ipynb` & `dashboard.md`):** A mobile-ready, single-page executive visual report (`reports/duka_board_report.png`), a before-and-after chart makeover (`figures/before.png` vs. `figures/after.png`), and a public Looker Studio dashboard analyzing 1,000 H1 2026 hardware orders.
+1. **County Education Office (`student_eda.ipynb`):** A structured five-step Exploratory Data Analysis (Structure, Univariate, Bivariate, Multivariate, and Hypotheses) across 1,200 secondary school students in six Kenyan counties, including subgroup segmentation, OLS trend-line modeling (`np.polyfit`), and targeted policy recommendations.
+2. **Duka Electronics Board (`board_report.ipynb` & `dashboard.md`):** A mobile-ready, single-page executive visual report (`reports/duka_board_report.png`), a before-and-after chart makeover (`figures/before.png` vs. `figures/after.png`), and a public Looker Studio dashboard analyzing 1,000 H1 2026 hardware orders.
 
 ---
 
@@ -61,5 +61,7 @@ Open student_eda.ipynb and board_report.ipynb in Jupyter Lab, VS Code, or Google
 ---
 
 **Duka Electronics H1 2026 Board Visual Report**
+
 **Board Summary**
+
 Duka Electronics delivered KES 71.7 million in revenue across 1,000 orders during the first half of 2026, with a typical order value of KES 55,000. Performance relies heavily on two engines: Laptops generated 57.9% of all revenue (KES 41.5 million), while our Nairobi flagship branch contributed 36.4% of total sales. However, monthly revenue peaked at KES 13.5 million in April before declining 19.3% by June, even accounting for one missing final day in June. Most purchases still happen in-store (58.3%) from standard retail customers. For the second half of 2026, the board should prioritize three actions: safeguard Nairobi laptop stock to prevent stockouts, bundle headphones and monitors with mid-tier smartphone and tablet sales to lift order values, and expand online and corporate account outreach across Mombasa, Nakuru, and Kisumu to reduce reliance on walk-in Nairobi traffic.
